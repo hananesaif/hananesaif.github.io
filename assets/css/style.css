@@ -1,0 +1,53 @@
+:root{
+     --principal:#9D0208;
+      --accent:#FFBA08;
+       --fonce:#6E0106;
+        --clair:#F7EBEB;
+     }
+body{
+     background-color:var(--clair); 
+     color:#212529;
+      font-family:Arial,sans-serif;
+     }
+.bg-principal{
+     background-color:var(--principal)!important; 
+    }
+.bg-fonce{
+     background-color:var(--fonce)!important;
+     }
+.btn-principal{
+     background-color:var(--principal);
+      color:#fff;
+       border:none; 
+    }
+.btn-principal:hover{
+     background-color:var(--fonce);
+      color:#fff; 
+    }
+.btn-accent{
+     background-color:var(--accent);
+      color:#212529;
+       font-weight:bold;
+     }
+.text-principal{
+     color:var(--principal)!important;
+     }
+.badge-accent{
+     background-color:var(--accent); 
+     color:#212529;
+     }
+.card img{
+     height:220px;
+      object-fit:cover;
+     }
+.carousel img{
+     height:420px;
+      object-fit:cover;
+     }
+footer a{ 
+    color:#fff;
+     text-decoration:none;
+     }
+footer a:hover{
+    text-decoration:underline;
+ }

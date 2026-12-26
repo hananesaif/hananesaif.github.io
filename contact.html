@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact – Souk Artisanat</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link href="assets/css/style.css" rel="stylesheet">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-principal sticky-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="index.html">
+<img src="logo.png" alt="Logo Souk Artisanat" width="40"> Souk Artisanat</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div class="collapse navbar-collapse" id="menu">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item">
+<a class="nav-link" href="index.html">Accueil</a>
+</li>
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" href="boutique.html" data-bs-toggle="dropdown">La boutique</a>
+<ul class="dropdown-menu">
+<li>
+<a class="dropdown-item" href="boutique.html">Tous les produits</a>
+</li>
+<li>
+<a class="dropdown-item" href="boutique.html">Tapis</a></li>
+<li>
+<a class="dropdown-item" href="boutique.html">Poterie</a></li>
+<li>
+<a class="dropdown-item" href="boutique.html">Maroquinerie</a>
+</li>
+</ul>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="panier.html">Panier <i class="bi bi-cart"></i>
+</a>
+</li>
+<li class="nav-item">
+<a class="nav-link" href="artisans.html">Nos artisans</a></li>
+<li class="nav-item">
+<a class="nav-link" href="a-propos.html">À propos</a></li>
+<li class="nav-item">
+<a class="nav-link active" href="contact.html">Contact</a></li>
+<li class="nav-item">
+<button class="btn btn-accent ms-2" data-bs-toggle="modal" data-bs-target="#modalConnexion">Connexion</button>
+</li>
+</ul>
+</div>
+</div>
+</nav>
+<div class="container my-4">
+<nav>
+<ol class="breadcrumb">
+<li class="breadcrumb-item">
+<a href="index.html">Accueil</a>
+</li>
+<li class="breadcrumb-item active">Contact</li>
+</ol>
+</nav>
+<h2 class="text-principal">Contactez-nous</h2>
+<div class="alert alert-info">
+<i class="bi bi-info-circle"></i> Nous vous répondons sous 24h, du lundi au samedi, de 9h à 18h.</div>
+
+<div class="row">
+<div class="col-md-7">
+<h4>Envoyez-nous un message</h4>
+<form class="needs-validation" novalidate>
+<div class="mb-3">
+<label class="form-label">Nom complet *</label>
+<input type="text" class="form-control" placeholder="Ex: Salma El Idrissi" required minlength="3">
+<div class="invalid-feedback">Le nom doit contenir au moins 3 caractères.</div>
+</div>
+<div class="mb-3">
+<label class="form-label">E-mail *</label>
+<input type="email" class="form-control" placeholder="exemple@gmail.com" required>
+<div class="invalid-feedback">Adresse e-mail invalide.</div>
+</div>
+<div class="mb-3">
+<label class="form-label">Téléphone *</label>
+<input type="tel" class="form-control" placeholder="06XXXXXXXX" required pattern="0[567][0-9]{8}">
+<div class="invalid-feedback">Numéro marocain invalide. Ex: 0612345678</div>
+</div>
+<div class="mb-3">
+<label class="form-label">Sujet *</label>
+<select class="form-select" required>
+<option value="">Choisir un sujet...</option>
+<option>Commande</option>
+<option>Livraison</option>
+<option>Retour / Échange</option>
+<option>Devenir artisan partenaire</option>
+<option>Autre</option>
+</select>
+<div class="invalid-feedback">Veuillez choisir un sujet.</div>
+</div>
+<div class="mb-3">
+<label class="form-label">Message *</label>
+<textarea class="form-control" rows="4" placeholder="Écrivez votre message ici..." required minlength="20"></textarea>
+<div class="invalid-feedback">Au moins 20 caractères.</div>
+</div>
+<div class="form-check mb-3">
+<input type="checkbox" class="form-check-input" required>
+<label class="form-check-label">J'accepte que mes données soient utilisées pour traiter ma demande.</label>
+<div class="invalid-feedback">Vous devez accepter pour envoyer.</div>
+</div>
+<button class="btn btn-principal" type="submit">
+<i class="bi bi-send"></i> Envoyer</button>
+</form>
+</div>
+<div class="col-md-5">
+<div class="card p-3">
+<i class="bi bi-geo-alt text-principal"></i><h5> Nos coordonnées</h5>
+<p>
+<strong>Souk Artisanat</strong>
+<br>Quartier Gueliz, Marrakech<br>Maroc</p>
+<p><i class="bi bi-envelope"></i> contact@soukartisanat.ma<br>
+<i class="bi bi-telephone"></i> 06 00 00 00 00<br><i class="bi bi-clock"></i> Lun - Sam : 9h à 18h</p>
+<hr>
+<h5>Suivez-nous</h5>
+<p><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">TikTok</a></p>
+</div>
+<div class="card p-3 mt-3 bg-warning bg-opacity-25">
+<h5>Besoin d'aide rapide ?</h5>
+<p>Pour suivre votre commande, envoyez-nous votre numéro de commande par e-mail ou appelez-nous.</p>
+</div>
+</div>
+</div>
+</div>
+<footer class="bg-fonce text-white p-4">
+<div class="container row">
+<div class="col-md-4">
+<h5>Souk Artisanat</h5>
+<p>Le savoir-faire marocain, livré chez vous.</p>
+<p>Marrakech, Maroc<br>contact@soukartisanat.ma<br>06 00 00 00 00</p>
+</div>
+<div class="col-md-4">
+<h5>Liens</h5>
+<a href="index.html">Accueil</a>
+<br><a href="boutique.html">Boutique</a><br>
+<a href="contact.html">Contact</a></div>
+<div class="col-md-4">
+<h5>Suivez-nous</h5>
+<a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">TikTok</a></div>
+</div>
+<p class="text-center mt-3">© 2026 Souk Artisanat</p>
+</footer>
+<div class="modal fade" id="modalConnexion" tabindex="-1">
+<div class="modal-dialog">
+<div class="modal-content">
+<div class="modal-header bg-principal text-white">
+<h5 class="modal-title">Connexion</h5>
+<button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+</div>
+<div class="modal-body">
+<div id="msg-connexion" class="alert alert-success" style="display:none">Connexion réussie !</div>
+<form id="form-connexion" class="needs-validation" novalidate>
+<div class="mb-3">
+<label class="form-label">E-mail</label>
+<input type="email" class="form-control" required>
+<div class="invalid-feedback">Veuillez saisir une adresse e-mail valide.</div>
+</div>
+<div class="mb-3">
+<label class="form-label">Mot de passe</label>
+<input type="password" class="form-control" required minlength="8">
+<div class="invalid-feedback">Au moins 8 caractères.</div>
+</div>
+<div class="form-check mb-3">
+<input type="checkbox" class="form-check-input" id="souvenir">
+<label class="form-check-label" for="souvenir">Se souvenir de moi</label>
+</div>
+<button class="btn btn-principal w-100" type="submit">Se connecter</button>
+</form>
+</div>
+</div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>
